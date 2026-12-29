@@ -35,7 +35,7 @@
     .container.footer-inner { max-width: 1100px; margin: 0 auto; }
   </style>
   <title>Why Your Ads Stop Working After 60 Days · Signals · LoopWorker</title>
-  <meta name="description" content="Most ads stop working not because they got old but because the category moved. Here's how to read ad-longevity signals to know when to refresh creative vs.">
+  <meta name="description" content="Diagnose falling ad performance by separating creative fatigue, market changes, delivery and tracking before testing a new hook or offer.">
   <link rel="canonical" href="https://www.loopworker.com/blog/why-ads-stop-working-after-60-days.html">
   <meta name="author" content="Alex Lamb">
   <meta name="theme-color" content="#080808">
@@ -43,12 +43,12 @@
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://www.loopworker.com/blog/why-ads-stop-working-after-60-days.html">
   <meta property="og:title" content="Why Your Ads Stop Working After 60 Days">
-  <meta property="og:description" content="Most ads stop working not because they got old but because the category moved. Here's how to read ad-longevity signals to know when to refresh creative vs.">
+  <meta property="og:description" content="Diagnose falling ad performance by separating creative fatigue, market changes, delivery and tracking before testing a new hook or offer.">
   <meta property="og:image" content="https://www.loopworker.com/images/loopworker-og.png">
   <meta property="og:site_name" content="LoopWorker">
   <meta property="og:locale" content="en_US">
   <meta property="article:published_time" content="2026-05-31">
-  <meta property="article:modified_time" content="2026-05-31">
+  <meta property="article:modified_time" content="2026-12-29">
   <meta property="article:author" content="Alex Lamb">
   <meta property="article:section" content="Signal Patterns">
   <meta property="article:tag" content="paid acquisition">
@@ -56,7 +56,7 @@
   <meta property="article:tag" content="category signals">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Why Your Ads Stop Working After 60 Days">
-  <meta name="twitter:description" content="Most ads stop working not because they got old but because the category moved. Here's how to read ad-longevity signals to know when to refresh creative vs.">
+  <meta name="twitter:description" content="Diagnose falling ad performance by separating creative fatigue, market changes, delivery and tracking before testing a new hook or offer.">
   <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23080808' width='100' height='100'/><text x='50' y='65' font-size='52' text-anchor='middle' fill='%23D4A017'>◉</text></svg>">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◉</text></svg>">
   <link rel="dns-prefetch" href="https://buy.stripe.com">
@@ -118,80 +118,124 @@
 
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://www.loopworker.com/#organization",
-        "name": "LoopWorker",
-        "url": "https://www.loopworker.com/",
-        "slogan": "Evidence before execution.",
-        "founder": { "@type": "Person", "name": "Alex Lamb", "url": "https://www.loopworker.com/about.html" }
-      },
-      {
-        "@type": "Article",
-        "headline": "Why your ads stop working after 60 days",
-        "alternativeHeadline": "Ads die when the category moves, not when creative fatigues",
-        "description": "Most ads stop working not because creative got old. They stop because the category moved. Here's how to read the signal.",
-        "url": "https://www.loopworker.com/blog/why-ads-stop-working-after-60-days.html",
-        "datePublished": "2026-05-31",
-        "dateModified": "2026-05-31",
-        "wordCount": 1180,
-        "timeRequired": "PT5M",
-        "inLanguage": "en-US",
-        "author": { "@type": "Person", "name": "Alex Lamb", "url": "https://www.loopworker.com/about.html" },
-        "publisher": { "@id": "https://www.loopworker.com/#organization" },
-        "mainEntityOfPage": "https://www.loopworker.com/blog/why-ads-stop-working-after-60-days.html",
-        "image": "https://www.loopworker.com/images/loopworker-og.png",
-        "about": ["paid acquisition", "ad longevity", "category signals", "market intelligence"],
-        "keywords": "ad fatigue, ad longevity, why ads stop working, creative refresh, category movement"
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Why do ads stop working after 60 days?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Most ads stop working because the category around them moved. New competitor hooks, new buyer language, and new offer structures shift what the audience expects. The ad didn't fatigue. The market frame did. Read ad-longevity signals across competitors before assuming creative is the problem." }
-          },
-          {
-            "@type": "Question",
-            "name": "How long should an ad run before being refreshed?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Run as long as the category around it stays still. If competitor hooks are also surviving 90+ days, your ad is fine. If 3+ competitors have shipped new angles in the last 30 days, you're behind the frame even if your CPA looks stable." }
-          },
-          {
-            "@type": "Question",
-            "name": "What is ad longevity?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Ad longevity is the number of days an ad has been live and continues to be served. It's a public signal in ad libraries. Long-running ads usually indicate the category is rewarding that hook or offer angle." }
-          },
-          {
-            "@type": "Question",
-            "name": "Is ad fatigue real?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Ad fatigue exists at the audience-size level (small audiences saturate fast). But for most ads under $50K/mo spend, the bigger signal is category drift, not audience fatigue. Diagnose category first." }
-          },
-          {
-            "@type": "Question",
-            "name": "What's the difference between creative refresh and repositioning?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Creative refresh swaps the hook, visual, or angle inside the same offer frame. Repositioning changes the offer frame itself. If competitor offers shifted, refresh won't fix it. You need to reposition." }
-          }
-        ]
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.loopworker.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Signals", "item": "https://www.loopworker.com/blog/" },
-          { "@type": "ListItem", "position": 3, "name": "Why your ads stop working after 60 days", "item": "https://www.loopworker.com/blog/why-ads-stop-working-after-60-days.html" }
-        ]
-      },
-      {
-        "@type": "DefinedTerm",
-        "name": "Ad longevity",
-        "description": "The number of consecutive days an ad has been live in a public ad library. Long-running ads signal the category is rewarding that offer frame.",
-        "inDefinedTermSet": "https://www.loopworker.com/glossary/"
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.loopworker.com/#organization",
+      "name": "LoopWorker",
+      "url": "https://www.loopworker.com/",
+      "slogan": "Evidence before execution.",
+      "founder": {
+        "@type": "Person",
+        "name": "Alex Lamb",
+        "url": "https://www.loopworker.com/about.html"
       }
-    ]
-  }
+    },
+    {
+      "@type": "Article",
+      "headline": "Why your ads stop working after 60 days",
+      "alternativeHeadline": "Creative fatigue, delivery and market changes: an evidence-led diagnosis",
+      "description": "Diagnose falling ad performance by separating creative fatigue, market changes, delivery and tracking before testing a new hook or offer.",
+      "url": "https://www.loopworker.com/blog/why-ads-stop-working-after-60-days.html",
+      "datePublished": "2026-05-31",
+      "dateModified": "2026-12-29",
+      "timeRequired": "PT5M",
+      "inLanguage": "en-US",
+      "author": {
+        "@type": "Person",
+        "name": "Alex Lamb",
+        "url": "https://www.loopworker.com/about.html"
+      },
+      "publisher": {
+        "@id": "https://www.loopworker.com/#organization"
+      },
+      "mainEntityOfPage": "https://www.loopworker.com/blog/why-ads-stop-working-after-60-days.html",
+      "image": "https://www.loopworker.com/images/loopworker-og.png",
+      "about": [
+        "paid acquisition",
+        "ad longevity",
+        "category signals",
+        "market intelligence"
+      ],
+      "keywords": "ad fatigue, ad longevity, why ads stop working, creative refresh, category movement"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why do ads stop working after 60 days?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no fixed expiration at sixty days. Verify measurement, delivery, audience exposure, landing page conversion and competitor messaging before diagnosing the decline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long should an ad run before being refreshed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Refresh based on actual qualified outcomes, reach and response trends, not a calendar alone. Long-running competitor ads do not establish your campaign's performance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is ad fatigue real?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Repeated exposure or reaching fewer new people can contribute to fatigue. Check actual audience and response data rather than relying on a fixed budget or audience-size rule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the difference between creative refresh and repositioning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A refresh changes creative within the existing offer. Repositioning changes the offer's framing. Test the latter only when evidence supports that hypothesis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I check ad longevity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use public ad libraries where available. Record displayed start date, active status, the observation date and creative details. Availability varies, and longevity does not establish spend or profitability."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.loopworker.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Signals",
+          "item": "https://www.loopworker.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Why your ads stop working after 60 days",
+          "item": "https://www.loopworker.com/blog/why-ads-stop-working-after-60-days.html"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Ad longevity",
+      "description": "Elapsed time between a public ad library's displayed start date and the observation, where available. Longevity does not establish profitability.",
+      "inDefinedTermSet": "https://www.loopworker.com/glossary/"
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -236,101 +280,101 @@
 
     <h1 class="sig-h1">Why your ads stop working <em>after 60 days.</em></h1>
 
-    <p class="sig-lead">It's almost never creative fatigue. The category moved.</p>
+    <p class="sig-lead">Creative fatigue is real. So are market shifts, delivery changes, and tracking failures.</p>
 
     <aside class="sig-tldr">
       <span class="sig-tldr-label">◆ TL;DR</span>
-      <p>Ads stop working when the category around them shifts. New competitor hooks, new buyer language, new offer frames change what the audience expects. The ad didn't fatigue. The market frame did. Before swapping creative, check ad-library longevity on 5 competitors. If their long-running ads also died in the same window, reposition the offer. If only yours died, refresh the hook.</p>
+      <p>Sixty days is not a universal expiration date. If cost per qualified inquiry rises, compare like-for-like periods and check measurement, delivery, audience exposure and landing page conversion before changing an ad. Competitor creative shifts can suggest an offer hypothesis, but public longevity cannot prove profitability.</p>
     </aside>
 
     <section class="sig-section">
-      <h2>The 8 PM scroll.</h2>
-      <p>A founder I worked with last quarter sent me a Slack at 8 PM. "Our best ad just died. CPA doubled in a week. I'm rewriting the hook tonight."</p>
-      <p>I asked one question back. "Have you checked what your competitors are running this week?"</p>
-      <p>She hadn't. She rewrote the hook anyway. The new hook performed worse. She rewrote it again. Worse again. Three weeks and $14K of spend later, she stopped, opened Meta's ad library, and pulled every ad from her top six competitors.</p>
-      <p>Four of them had shipped new angles in the prior 30 days. The category had moved. Her hook hadn't fatigued. It had become wrong.</p>
+      <h2>The expensive guess.</h2>
+      <p>Illustrative example: a law firm notices its paid campaign generates fewer qualified consultations. The team wants to replace the headline immediately. Before editing, identify when and where the change happened.</p>
+      <p>Compare the same weekdays, campaign type, geography and device mix. Separate qualified consultations from raw leads, and allow for conversion reporting delay.</p>
+      <p>Check whether spend, reach, frequency, click-through rate, landing-page conversions, call completion or the definition of a conversion changed. Google Ads explains several possible drivers in its <a href="https://support.google.com/google-ads/answer/12077891?hl=en-Digital">performance fluctuation guidance</a>, including changes to bidding, budgets and conversion tracking.</p>
+      <p>If a conversion event stopped reporting, fix measurement before changing creative. If landing-page visitors are steady but qualified calls decline, inspect the page and intake. If exposure rises while response falls, creative fatigue becomes a stronger testable hypothesis.</p>
     </section>
 
     <section class="sig-section">
       <h2>The mechanism.</h2>
 
-      <div class="sig-def"><strong>Ad longevity:</strong>The number of consecutive days an ad has been live in a public ad library. Long-running ads (90+ days) signal the category is rewarding that offer frame. When 3+ competitors retire long-runners in the same 30-day window, the category just shifted.</div>
+      <div class="sig-def"><strong>Ad longevity:</strong>The elapsed time between a public library's displayed start date and your observation, where available. Record active status and date separately. Longevity is a clue about messaging, not proof of spend, audience, continuity or results.</div>
 
-      <p>Most performance-marketing diagnostics start with the wrong unit. We look at <strong>our</strong> CTR, <strong>our</strong> CPA, <strong>our</strong> ROAS. The audience doesn't see those numbers. The audience sees a feed.</p>
+      <p>Start with <strong>our</strong> CTR, <strong>our</strong> CPA and <strong>our</strong> ROAS, then compare exposure and actual qualified outcomes. The audience also sees competitors' offers and proof, so investigate those independently rather than interpreting a dashboard in isolation.</p>
 
-      <p>In that feed, your ad sits next to every other ad in the category. If competitor ads have all shifted to a new proof angle, your previous-frame ad reads as outdated even if the creative is identical to last month. The visual is the same. The frame around it changed.</p>
+      <p>If several relevant competitors change their messaging, log dates, hooks, offer, destination and proof. Ask whether buyers now encounter different objections or expectations. This is evidence for a hypothesis, not a demonstration that the new offer converts better.</p>
 
       <div class="sig-stat-row">
         <div class="sig-stat">
-          <div class="sig-stat-num">90+</div>
-          <div class="sig-stat-label">days an ad survives when category is stable</div>
+          <div class="sig-stat-num">1</div>
+          <div class="sig-stat-label">Compare like-for-like periods and qualified leads</div>
         </div>
         <div class="sig-stat">
-          <div class="sig-stat-num">30</div>
-          <div class="sig-stat-label">day window when category shifts (3+ competitors swap)</div>
+          <div class="sig-stat-num">2</div>
+          <div class="sig-stat-label">Check exposure, delivery and tracking</div>
         </div>
         <div class="sig-stat">
-          <div class="sig-stat-num">$14K</div>
-          <div class="sig-stat-label">average client spend before they diagnose category drift</div>
+          <div class="sig-stat-num">3</div>
+          <div class="sig-stat-label">Record competing offers and test one hypothesis</div>
         </div>
       </div>
 
-      <h3>The two failure modes look identical.</h3>
-      <p>Creative fatigue and category drift produce the same dashboard: CPA up, CTR down, ROAS down. Same symptoms, different causes. Treating the wrong one is what costs the next $14K.</p>
+      <h3>Different problems can look identical.</h3>
+      <p>Rising cost, declining response and fewer conversions can reflect many causes. Meta's own <a href="https://business-auth.facebook.com/business/learn/video/creative-fatigue">creative-fatigue guidance</a> connects underperformance with reaching fewer new people. A competitor's new ad cannot diagnose your frequency, auction costs, site or intake.</p>
 
       <div class="sig-callout">
-        <p>Your ad doesn't get old. Its context does.</p>
+        <p>Diagnose the problem before deciding what to change.</p>
       </div>
     </section>
 
     <section class="sig-section">
       <h2>The move.</h2>
-      <p>Before you rewrite the hook, run a 20-minute category-drift check:</p>
+      <p>Before you rewrite the hook, run this short diagnostic:</p>
 
       <ol>
-        <li><strong>Pull your top 6 competitors</strong> from Meta Ad Library and Facebook Page Transparency. Free, public, 5 minutes.</li>
-        <li><strong>Sort their ads by longevity.</strong> Note any ad live 60+ days. Note any new ad live under 30 days.</li>
-        <li><strong>Map the shift.</strong> If 3+ competitors retired long-runners in the same window and shipped new angles, the category just moved. That's a repositioning trigger, not a refresh trigger.</li>
-        <li><strong>Read the new angles.</strong> What did they move toward? Risk reversal? Founder proof? New objection? That's where the category is forming its next expectation.</li>
-        <li><strong>Reposition the offer frame</strong> to match the new layer before you write a single new hook. Hook refresh on the old frame won't survive.</li>
+        <li><strong>Set a comparable baseline.</strong> Record spend, impressions, clicks, frequency or reach where relevant, tracked conversions and qualified outcomes for matched dates. Check reporting delay.</li>
+        <li><strong>Check your own funnel.</strong> Verify tracking, campaign or budget edits, landing-page availability and intake before blaming the creative.</li>
+        <li><strong>Inspect comparable competitors.</strong> Use public ad libraries; record start date, status, message, proof and destination for advertisers sharing your buyers and market. Do not infer results or unseen budgets.</li>
+        <li><strong>Read the new angles.</strong> Note changes in objections, proof or offer. Decide which difference matters to your own audience, and write down why.</li>
+        <li><strong>Test one meaningful change.</strong> Keep the audience, destination and measurement comparable where feasible; change the hook or offer, not both. Use qualified inquiries or paid conversions rather than engagement alone.</li>
       </ol>
 
       <h3>When refresh is actually the answer.</h3>
-      <p>Refresh, not reposition, when:</p>
+      <p>Consider a creative refresh first when:</p>
       <ul>
-        <li>Your competitors' long-runners are still live. The category hasn't moved.</li>
-        <li>You're below $50K/mo spend on small audiences (under 1M reach). Frequency fatigue is real at small scale.</li>
-        <li>The ad ran 6+ months and the visual style itself looks dated against the platform's current native aesthetic.</li>
+        <li>Exposure is rising while response declines in comparable audiences, and there is no clear measurement or landing-page break.</li>
+        <li>The ad is reaching fewer new people or campaign diagnostics indicate fatigue. No fixed spend or audience threshold proves it.</li>
+        <li>The offer remains relevant but the existing visuals or message do not communicate it clearly. Test truly distinct creative.</li>
       </ul>
     </section>
 
     <section class="sig-section">
-      <h2>Back to the 8 PM scroll.</h2>
-      <p>The founder eventually repositioned. Same product. New offer frame, rewritten around the proof gap her competitors had just opened up. First month after the reposition: CPA dropped to 70% of the pre-drift baseline. Her hook from six months ago is back in rotation now. Same words. Different category around it.</p>
-      <p>It wasn't the creative. It was never the creative.</p>
+      <h2>Choose the next test.</h2>
+      <p>For the hypothetical law firm, a tracking problem calls for a measurement fix; audience saturation calls for a creative test; a genuine changed buyer expectation calls for an offer or landing-page test. Record the starting result and evaluation period before making any change.</p>
+      <p>Protect the budget by resolving the best-supported explanation first. There is no guaranteed performance improvement from a refresh or repositioning.</p>
     </section>
 
     <section class="sig-faq">
       <div class="sig-faq-label">◆ Common questions</div>
       <details>
         <summary>Why do ads stop working after 60 days?</summary>
-        <p>The category around them usually moved. New competitor hooks, new buyer language, and new offer structures shift what the audience expects. Read ad-library longevity on 5 competitors before assuming your creative is the problem.</p>
+        <p>There is no fixed expiration at sixty days. Verify measurement, delivery, audience exposure, landing page conversion and competitor messaging before diagnosing the decline.</p>
       </details>
       <details>
         <summary>How long should an ad run before being refreshed?</summary>
-        <p>As long as the category around it stays still. If competitor hooks are surviving 90+ days, your ad is fine. If 3+ competitors shipped new angles in the last 30 days, you're behind the frame even if your CPA looks stable.</p>
+        <p>Refresh based on actual qualified outcomes, reach and response trends, not a calendar alone. Long-running competitor ads do not establish your campaign's performance.</p>
       </details>
       <details>
         <summary>Is ad fatigue real?</summary>
-        <p>At small audience sizes, yes. For most ads under $50K/mo spend on audiences over 1M, the bigger signal is category drift, not audience fatigue. Diagnose category first.</p>
+        <p>Yes. Repeated exposure or reaching fewer new people can contribute to fatigue. Check actual audience and response data rather than relying on a fixed budget or audience-size rule.</p>
       </details>
       <details>
         <summary>What's the difference between creative refresh and repositioning?</summary>
-        <p>Refresh swaps the hook inside the same offer frame. Repositioning changes the frame itself. If competitor offers shifted, refresh won't fix it.</p>
+        <p>A refresh changes creative within the existing offer. Repositioning changes the offer's framing. Test the latter only when evidence supports that hypothesis.</p>
       </details>
       <details>
         <summary>How do I check ad longevity?</summary>
-        <p>Meta Ad Library, Facebook Page Transparency, TikTok Creative Center, LinkedIn Ad Library. All public. All free. Sort by "active since" and note any ad live 60+ days.</p>
+        <p>Use public ad libraries where available. Record displayed start date, active status, the observation date and creative details. Availability varies, and longevity does not establish spend or profitability.</p>
       </details>
     </section>
 
@@ -354,7 +398,7 @@
       </ul>
     </section>
 
-    <p class="sig-foot">Last updated May 31, 2026. Field notes by <a href="/#about">Alex Lamb</a>, LoopWorker.</p>
+    <p class="sig-foot">Last updated December 29, 2026. Field notes by <a href="/#about">Alex Lamb</a>, LoopWorker.</p>
   </main>
 
   <footer class="v5-foot">
